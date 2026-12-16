@@ -71,7 +71,7 @@
       width: 100%;
       min-height: 100vh;
       min-height: 100dvh;
-      background-color: var(--studio-blue);
+      background: linear-gradient(180deg, #054E9E 0%, #0A5EB8 50%, #064794 100%);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -81,20 +81,43 @@
       overflow: hidden;
     }
 
+    /* Pengaturan Proporsi Foto di HP agar Kedua Wajah Terlihat Jelas */
     .stage-bg-photo {
       position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 22%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -48%);
+      width: 142%;
+      max-width: none;
+      height: auto;
       z-index: 1;
+      -webkit-mask-image: linear-gradient(
+        180deg,
+        transparent 0%,
+        rgba(0, 0, 0, 0.85) 14%,
+        #000000 25%,
+        #000000 75%,
+        rgba(0, 0, 0, 0.85) 88%,
+        transparent 100%
+      );
+      mask-image: linear-gradient(
+        180deg,
+        transparent 0%,
+        rgba(0, 0, 0, 0.85) 14%,
+        #000000 25%,
+        #000000 75%,
+        rgba(0, 0, 0, 0.85) 88%,
+        transparent 100%
+      );
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 640px) {
       .stage-bg-photo {
+        width: auto;
+        height: 82vh;
+        max-width: 95%;
         object-fit: contain;
-        object-position: center center;
+        transform: translate(-50%, -50%);
       }
     }
 
@@ -104,12 +127,12 @@
       z-index: 2;
       background: linear-gradient(
         180deg,
-        rgba(8, 86, 173, 0.92) 0%,
-        rgba(10, 94, 184, 0.68) 24%,
-        rgba(10, 94, 184, 0.08) 46%,
-        rgba(10, 94, 184, 0.15) 62%,
-        rgba(7, 74, 150, 0.85) 85%,
-        rgba(6, 62, 130, 0.96) 100%
+        rgba(5, 72, 148, 0.88) 0%,
+        rgba(10, 94, 184, 0.35) 26%,
+        rgba(10, 94, 184, 0.05) 48%,
+        rgba(10, 94, 184, 0.12) 64%,
+        rgba(6, 68, 140, 0.82) 86%,
+        rgba(5, 56, 118, 0.96) 100%
       );
       pointer-events: none;
     }
@@ -142,7 +165,7 @@
       font-size: 3.75rem;
       line-height: 1.05;
       color: #FFFFFF;
-      text-shadow: 0 3px 16px rgba(4, 42, 92, 0.35);
+      text-shadow: 0 3px 16px rgba(4, 42, 92, 0.45);
       margin: 0.2rem 0;
     }
 
@@ -155,7 +178,7 @@
     .stage-date-text {
       font-size: 0.88rem;
       letter-spacing: 1.5px;
-      color: rgba(255, 255, 255, 0.92);
+      color: rgba(255, 255, 255, 0.95);
       font-weight: 400;
     }
 
@@ -175,7 +198,7 @@
 
     .cover-kepada {
       font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255, 255, 255, 0.9);
       margin-bottom: 0.25rem;
     }
 
@@ -183,7 +206,7 @@
       font-size: 1.45rem;
       font-weight: 700;
       color: #FFFFFF;
-      text-shadow: 0 2px 10px rgba(4, 42, 92, 0.4);
+      text-shadow: 0 2px 10px rgba(4, 42, 92, 0.45);
       margin-bottom: 0.75rem;
     }
 
@@ -196,7 +219,7 @@
 
     .cover-disclaimer {
       font-size: 0.72rem;
-      color: rgba(255, 255, 255, 0.85);
+      color: rgba(255, 255, 255, 0.88);
       margin-bottom: 1.25rem;
     }
 
@@ -205,7 +228,7 @@
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.65);
       padding: 0.72rem 1.75rem;
       border-radius: 10px;
       font-family: inherit;
@@ -218,7 +241,7 @@
       gap: 0.5rem;
       text-decoration: none;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 20px rgba(4, 42, 92, 0.2);
+      box-shadow: 0 6px 20px rgba(4, 42, 92, 0.25);
     }
 
     .btn-glass:hover {
@@ -237,7 +260,7 @@
     }
 
     .glass-time-box {
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.22);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       border: 1px solid rgba(255, 255, 255, 0.45);
@@ -255,7 +278,7 @@
 
     .glass-time-box small {
       font-size: 0.68rem;
-      color: rgba(255, 255, 255, 0.9);
+      color: rgba(255, 255, 255, 0.92);
       letter-spacing: 0.5px;
     }
 
