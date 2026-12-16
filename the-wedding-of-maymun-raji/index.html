@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230056B3' stroke='%23FFFFFF' stroke-width='3'/%3E%3Ccircle cx='25' cy='35' r='10' fill='none' stroke='%23FFFFFF' stroke-width='3'/%3E%3Ccircle cx='39' cy='35' r='10' fill='none' stroke='%23D6E8FF' stroke-width='3'/%3E%3C/svg%3E" />
 
-  <!-- Google Fonts (Script Kaligrafi Elegan + Sans Serif Bersih) -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -65,9 +65,7 @@
       color: var(--studio-blue-dark);
     }
 
-    /* ============================================================
-       FULL-BLEED SEAMLESS PHOTO STAGE (COVER & HERO)
-       ============================================================ */
+    /* FULL-BLEED SEAMLESS PHOTO STAGE (COVER & HERO) */
     .full-photo-stage {
       position: relative;
       width: 100%;
@@ -83,7 +81,6 @@
       overflow: hidden;
     }
 
-    /* Foto Utama sebagai Latar Belakang Penuh */
     .stage-bg-photo {
       position: absolute;
       inset: 0;
@@ -101,18 +98,19 @@
       }
     }
 
-    /* Gradasi Biru Menyatu (Seamless) di Atas dan Bawah agar Teks Terbaca Jelas */
     .stage-gradient-overlay {
       position: absolute;
       inset: 0;
       z-index: 2;
-      background: linear-gradient(180deg,
-          rgba(8, 86, 173, 0.92) 0%,
-          rgba(10, 94, 184, 0.68) 24%,
-          rgba(10, 94, 184, 0.08) 46%,
-          rgba(10, 94, 184, 0.15) 62%,
-          rgba(7, 74, 150, 0.85) 85%,
-          rgba(6, 62, 130, 0.96) 100%);
+      background: linear-gradient(
+        180deg,
+        rgba(8, 86, 173, 0.92) 0%,
+        rgba(10, 94, 184, 0.68) 24%,
+        rgba(10, 94, 184, 0.08) 46%,
+        rgba(10, 94, 184, 0.15) 62%,
+        rgba(7, 74, 150, 0.85) 85%,
+        rgba(6, 62, 130, 0.96) 100%
+      );
       pointer-events: none;
     }
 
@@ -202,7 +200,6 @@
       margin-bottom: 1.25rem;
     }
 
-    /* Tombol Glassmorphism Transparan seperti di Referensi TikTok */
     .btn-glass {
       background: rgba(255, 255, 255, 0.22);
       backdrop-filter: blur(8px);
@@ -262,9 +259,7 @@
       letter-spacing: 0.5px;
     }
 
-    /* ============================================================
-       KONTEN LANJUTAN SETELAH HERO
-       ============================================================ */
+    /* KONTEN LANJUTAN */
     main {
       max-width: 780px;
       margin: 0 auto;
@@ -379,7 +374,7 @@
       margin: 1.1rem 0;
     }
 
-    /* Couple Section (Foto Profil 3.jpg & 2.jpg) */
+    /* Couple Section */
     .couple-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -1097,21 +1092,17 @@
     </svg>
   </button>
 
-  <!-- ============================================================
-       1. COVER / SAMPUL FULL-BLEED PHOTO (SEPERTI REFERENSI TIKTOK)
-       ============================================================ -->
+  <!-- 1. COVER / SAMPUL FULL-BLEED PHOTO -->
   <div id="cover" class="full-photo-stage">
-    <img src="1.jpg" alt="Maymun & Raji" class="stage-bg-photo" />
+    <img src="cover.jpg" alt="Maymun & Raji" class="stage-bg-photo" />
     <div class="stage-gradient-overlay"></div>
 
-    <!-- Bagian Atas Cover -->
     <div class="stage-top-content">
       <p class="stage-subtitle">The Wedding Of</p>
       <h1 class="stage-couple-name script-font">Maymun &amp; Raji</h1>
       <p class="stage-date-text">Minggu, 3 Januari 2027</p>
     </div>
 
-    <!-- Bagian Bawah Cover -->
     <div class="stage-bottom-content">
       <p class="cover-kepada">Kepada Yth:</p>
       <h3 id="guest-name" class="cover-guest-title">Tamu Undangan</h3>
@@ -1129,11 +1120,9 @@
     </div>
   </div>
 
-  <!-- ============================================================
-       2. HERO PEMBUKA FULL-BLEED PHOTO + COUNTDOWN + SAVE THE DATE
-       ============================================================ -->
+  <!-- 2. HERO PEMBUKA FULL-BLEED PHOTO -->
   <header class="full-photo-stage">
-    <img src="1.jpg" alt="Maymun & Raji" class="stage-bg-photo" />
+    <img src="cover.jpg" alt="Maymun & Raji" class="stage-bg-photo" />
     <div class="stage-gradient-overlay"></div>
 
     <div class="stage-top-content">
@@ -1157,9 +1146,7 @@
     </div>
   </header>
 
-  <!-- ============================================================
-       3. KONTEN UTAMA UNDANGAN
-       ============================================================ -->
+  <!-- 3. KONTEN UTAMA UNDANGAN -->
   <main>
     <!-- MUKADIMAH & AYAT SUCI -->
     <section class="content-section reveal">
@@ -1178,7 +1165,7 @@
       </div>
     </section>
 
-    <!-- PROFIL MEMPELAI DENGAN FOTO MASING-MASING -->
+    <!-- PROFIL MEMPELAI -->
     <section class="content-section reveal">
       <span class="section-tag">Mempelai</span>
       <h2 class="section-title script-font">Pasangan Berbahagia</h2>
@@ -1192,14 +1179,14 @@
       </p>
 
       <div class="couple-grid">
-        <!-- Mempelai Wanita (Foto 3.jpg) -->
+        <!-- Mempelai Wanita -->
         <div class="person-card">
           <div class="profile-photo-box">
-            <img src="3.jpg" alt="Siti Maimuna, S.M." />
+            <img src="wanita.jpg" alt="Siti Maimuna, S.M." />
           </div>
           <h3 class="person-name serif">Siti Maimuna, S.M.</h3>
           <p class="person-parents">
-            Putri ke-3 dari<br>
+            Putri ke-3 dari 5 bersaudara<br>
             <strong>Bapak H. Jastan & Ibu Hj. Laila</strong>
           </p>
           <a href="https://instagram.com/sitimaimuna03" target="_blank" class="ig-link">
@@ -1215,14 +1202,14 @@
 
         <div class="ampersand">&amp;</div>
 
-        <!-- Mempelai Pria (Foto 2.jpg) -->
+        <!-- Mempelai Pria -->
         <div class="person-card">
           <div class="profile-photo-box">
-            <img src="2.jpg" alt="Fahrur Raji, S.Ab." />
+            <img src="pria.jpg" alt="Fahrur Raji, S.Ab." />
           </div>
           <h3 class="person-name serif">Fahrur Raji, S.Ab.</h3>
           <p class="person-parents">
-            Putra ke-2 dari<br>
+            Putra ke-2 dari 4 bersaudara<br>
             <strong>Bapak Husni & Ibu Jamnah</strong>
           </p>
           <a href="https://instagram.com/fahrurrajiii" target="_blank" class="ig-link">
@@ -1332,38 +1319,38 @@
       </p>
 
       <div class="gallery-grid">
-        <div class="gallery-item" onclick="openLightbox('6.jpg')">
-          <img src="6.jpg" alt="Galeri Maymun & Raji 1" loading="lazy" />
+        <div class="gallery-item" onclick="openLightbox('galeri1.jpg')">
+          <img src="galeri1.jpg" alt="Galeri Maymun & Raji 1" loading="lazy" />
           <div class="gallery-overlay">Perbesar Foto</div>
         </div>
-        <div class="gallery-item" onclick="openLightbox('7.jpg')">
-          <img src="7.jpg" alt="Galeri Maymun & Raji 2" loading="lazy" />
+        <div class="gallery-item" onclick="openLightbox('galeri2.jpg')">
+          <img src="galeri2.jpg" alt="Galeri Maymun & Raji 2" loading="lazy" />
           <div class="gallery-overlay">Perbesar Foto</div>
         </div>
-        <div class="gallery-item" onclick="openLightbox('8.jpg')">
-          <img src="8.jpg" alt="Galeri Maymun & Raji 3" loading="lazy" />
+        <div class="gallery-item" onclick="openLightbox('galeri3.jpg')">
+          <img src="galeri3.jpg" alt="Galeri Maymun & Raji 3" loading="lazy" />
           <div class="gallery-overlay">Perbesar Foto</div>
         </div>
-        <div class="gallery-item" onclick="openLightbox('IMG_0965.jpg')">
-          <img src="IMG_0965.jpg" alt="Galeri Maymun & Raji 4" loading="lazy" />
+        <div class="gallery-item" onclick="openLightbox('galeri4.jpg')">
+          <img src="galeri4.jpg" alt="Galeri Maymun & Raji 4" loading="lazy" />
           <div class="gallery-overlay">Perbesar Foto</div>
         </div>
-        <div class="gallery-item" onclick="openLightbox('IMG_0962.jpg')">
-          <img src="IMG_0962.jpg" alt="Galeri Maymun & Raji 5" loading="lazy" />
+        <div class="gallery-item" onclick="openLightbox('galeri5.jpg')">
+          <img src="galeri5.jpg" alt="Galeri Maymun & Raji 5" loading="lazy" />
           <div class="gallery-overlay">Perbesar Foto</div>
         </div>
-        <div class="gallery-item" onclick="openLightbox('1 (1).jpg')">
-          <img src="1 (1).jpg" alt="Galeri Maymun & Raji 6" loading="lazy" />
+        <div class="gallery-item" onclick="openLightbox('galeri6.jpg')">
+          <img src="galeri6.jpg" alt="Galeri Maymun & Raji 6" loading="lazy" />
           <div class="gallery-overlay">Perbesar Foto</div>
         </div>
-        <div class="gallery-item tall-strip" onclick="openLightbox('Photo Strip isi 4 copy.jpg')">
-          <img src="Photo Strip isi 4 copy.jpg" alt="Photo Strip Maymun & Raji" loading="lazy" />
+        <div class="gallery-item tall-strip" onclick="openLightbox('photostrip.jpg')">
+          <img src="photostrip.jpg" alt="Photo Strip Maymun & Raji" loading="lazy" />
           <div class="gallery-overlay">Perbesar Photo Strip</div>
         </div>
       </div>
     </section>
 
-    <!-- WEDDING GIFT (TOMBOL PEMICU POP-UP) -->
+    <!-- WEDDING GIFT -->
     <section class="content-section reveal">
       <span class="section-tag">Tanda Kasih</span>
       <h2 class="section-title script-font">Wedding Gift</h2>
@@ -1451,14 +1438,13 @@
     <img id="lightbox-img" src="" alt="Preview Foto" />
   </div>
 
-  <!-- POP-UP MODAL WEDDING GIFT (BRI & ALAMAT MEMPELAI WANITA) -->
+  <!-- POP-UP MODAL WEDDING GIFT -->
   <div id="gift-modal" class="modal-overlay" onclick="closeGiftModalOnOutside(event)">
     <div class="modal-box">
       <button type="button" class="modal-close" aria-label="Tutup" onclick="closeGiftModal()">&times;</button>
 
       <span class="section-tag">Tanda Kasih</span>
-      <h3 class="script-font" style="font-size: 2.5rem; color: var(--studio-blue-dark); line-height: 1.15;">Wedding Gift
-      </h3>
+      <h3 class="script-font" style="font-size: 2.5rem; color: var(--studio-blue-dark); line-height: 1.15;">Wedding Gift</h3>
       <p style="font-size: 0.84rem; color: var(--text-muted); margin-top: 0.35rem;">
         Pilih metode pengiriman tanda kasih di bawah ini:
       </p>
