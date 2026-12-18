@@ -1589,12 +1589,13 @@
 
   <script>
     // 1. Ambil Nama Tamu dari URL (?to=Nama+Tamu)
-    const urlParams = new URLSearchParams(window.location.search);
-    const guestParam = urlParams.get('to');
-    if (guestParam) {
-      document.getElementById('guest-name').textContent = guestParam;
-      document.getElementById('sender-name').value = guestParam;
-    }
+const urlParams = new URLSearchParams(window.location.search);
+const guestParam = urlParams.get('to');
+if (guestParam) {
+  document.getElementById('guest-name').textContent = guestParam;
+  document.getElementById('sender-name').value = guestParam.replace(/\n/g, ' '); // <-- di baris ini
+}
+
 
     // 2. Buka Undangan & Putar Musik
     const audio = document.getElementById('bg-music');
